@@ -1,4 +1,4 @@
-import './globals.css';
+import './globals.css';import './contact-link-icons.css';
 import './mobile.css';
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
